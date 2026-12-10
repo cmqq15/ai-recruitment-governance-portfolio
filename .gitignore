@@ -1,0 +1,12 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Sensitive working materials must not be committed
+*.env
+*.pem
+*.key
+candidate-data/
+vendor-confidential/
