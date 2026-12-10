@@ -49,6 +49,12 @@ The portfolio applies governance controls to a high-impact employment use case. 
 
 This repository contains governance templates and a simulated incident, not empirical validation. Before use in a real organization, complete role-specific data mapping, vendor due diligence, legal review, accessibility review, security testing, a documented bias audit where applicable, and testing with representative data.
 
+## License
+
+This portfolio is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (**CC BY 4.0**).
+
+You may share and adapt these materials for any purpose, including commercially, provided you give appropriate credit to **Alex Hakuzimana**, link to the license, and indicate whether changes were made. See [LICENSE](LICENSE) for the full legal text.
+
 ## Suggested interview walkthrough
 
 Explain: **(1)** why hiring is high impact, **(2)** why a score cannot decide alone, **(3)** what evidence is needed before launch, **(4)** how a recruiter can override an output, and **(5)** how an unfair outcome becomes an investigated, remediated incident.
