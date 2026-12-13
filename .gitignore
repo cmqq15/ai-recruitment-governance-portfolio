@@ -10,3 +10,4 @@ Thumbs.db
 *.key
 candidate-data/
 vendor-confidential/
+.env
