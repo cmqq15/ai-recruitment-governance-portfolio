@@ -357,6 +357,36 @@ td:first-child { font-weight: 600; color: var(--ink); }
 .framework-list li { font-size: 0.85rem; }
 
 /* ---------- Checklist ---------- */
+.reviewer-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0 4px;
+}
+
+.reviewer-row label { font-size: 0.82rem; font-weight: 600; color: var(--ink-soft); }
+
+.reviewer-row input {
+  font: inherit;
+  font-size: 0.88rem;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  width: 220px;
+  max-width: 100%;
+}
+
+.reviewer-row input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+
+.save-indicator { font-size: 0.78rem; font-weight: 600; color: var(--ink-faint); }
+.save-saved { color: var(--green); }
+.save-error { color: var(--red); }
+
+.last-updated { font-size: 0.78rem; color: var(--ink-faint); margin: 4px 0 12px; }
+
 .progress-block {
   background: var(--surface);
   border: 1px solid var(--line);
